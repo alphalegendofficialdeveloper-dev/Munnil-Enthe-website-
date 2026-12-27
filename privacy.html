@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07080a" />
+  <title>Privacy Policy — Munnil Enthe?</title>
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <style>
+    :root {
+      --bg: #07080a;
+      --surface: #0f1218;
+      --surface-2: #161c27;
+      --text: #f3f6fa;
+      --muted: #98a4b5;
+      --amber: #f59e0b;
+      --line: rgba(255, 255, 255, 0.11);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 28px 16px 48px;
+      background:
+        radial-gradient(circle at 12% 0%, rgba(245, 158, 11, 0.14), transparent 36%),
+        var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      line-height: 1.7;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 26px;
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      object-fit: cover;
+      border: 1px solid var(--line);
+      background: var(--surface-2);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 14px;
+      border-radius: 11px;
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    h1 { margin: 0 0 6px; font-size: 1.75rem; color: var(--amber); }
+    h2 { margin: 22px 0 8px; font-size: 1.12rem; color: #fcd34d; }
+    p, li { color: var(--muted); font-size: 0.96rem; }
+    ul { margin: 6px 0 0; padding-left: 20px; }
+    a { color: #fcd34d; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="top">
+      <a class="brand" href="./index.html">
+        <img src="./logo.png" alt="Munnil Enthe logo" onerror="this.style.display='none'" />
+        <span>Munnil Enthe?</span>
+      </a>
+      <a class="btn" href="./index.html">Back to Live Map</a>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <p><strong>Effective Date:</strong> December 27, 2026 · <strong>Service:</strong> Munnil Enthe? (Kerala Live Road Alerts)</p>
+    <p><strong>Developer:</strong> Jeevan R Sethu (Alpha Legend) · <strong>Website:</strong> <a href="https://alphalegendofficialdeveloper-dev.github.io/Munnil-Enthe-website-/" target="_blank" rel="noopener">alphalegendofficialdeveloper-dev.github.io/Munnil-Enthe-website-/</a></p>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li><strong>Road Hazard Reports:</strong> When you publish an alert, the selected hazard category, optional short note/landmark, timestamp, and coordinates (restricted to Kerala bounds) are stored.</li>
+      <li><strong>GPS Coordinates:</strong> Location access is only requested when you tap GPS or nearby-search actions in your browser. Coordinates are not tracked continuously in the background.</li>
+      <li><strong>Local Browser Storage:</strong> Your device uses <code>localStorage</code> to cache recent alerts for offline viewing and remember alerts you chose to hide on that browser.</li>
+    </ul>
+
+    <h2>2. Database &amp; Retention</h2>
+    <p>Alerts sync with Firebase Realtime Database (<code>munnil-enthe-86c7f-default-rtdb.firebaseio.com</code>). Reports are filtered to a 24-hour window in the interface and governed by database validation rules.</p>
+
+    <h2>3. Third-Party Services</h2>
+    <ul>
+      <li><strong>Map Tiles:</strong> Leaflet and OpenStreetMap load map tiles in your browser.</li>
+      <li><strong>External Links:</strong> WhatsApp sharing, Google Maps nearby searches, and emergency <code>tel:</code> dialer links open outside the site under their own terms.</li>
+      <li><strong>No Embedded Translator:</strong> This website does not load third-party translation widgets.</li>
+    </ul>
+
+    <h2>4. Safety &amp; Content Guidelines</h2>
+    <p>Do not include phone numbers, vehicle plates, names, or other personal information in alert notes. During life-threatening emergencies, call official services such as <strong>112</strong>, <strong>108</strong>, or <strong>100</strong> directly.</p>
+
+    <h2>5. Contact &amp; Updates</h2>
+    <p>This policy may be updated as the project evolves. For questions or takedown requests regarding a public report, reach out via the GitHub repository for <a href="https://alphalegendofficialdeveloper-dev.github.io/Munnil-Enthe-website-/" target="_blank" rel="noopener">Munnil Enthe?</a>.</p>
+  </main>
+</body>
+</html>
